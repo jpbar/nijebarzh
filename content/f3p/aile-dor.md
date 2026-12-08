@@ -8,6 +8,10 @@ showSummary: false
 
 # Aile d'or
 
+{{< gallery >}}
+{{< figure src="../../images/voltige-f3p/aile-or_aresti.jpg" caption="Aile d'or" >}}
+{{< /gallery >}}
+
 ## Vidéo
 
 {{< youtube yyKxMaIkGvE >}}

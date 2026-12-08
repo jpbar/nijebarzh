@@ -8,6 +8,10 @@ showSummary: false
 
 # Programme Promotion 2025-2027
 
+{{< gallery >}}
+{{< figure src="../../images/voltige-f3p/promotion_aresti.jpg" caption="Promotion" >}}
+{{< /gallery >}}
+
 ## Vidéo du programme
 
 {{< youtube 1aLGJ8M5AIk >}}
