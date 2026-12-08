@@ -48,14 +48,6 @@ symétrie des rotations et à la constance des hauteurs.
 aux juges de connaître le programme par cœur — la vidéo ci-dessus le
 montre en vol.*
 
-<details>
-<summary>Référence réglementaire</summary>
-
-Source : règlement F3P FFAM, Réf. n°318, applicable au
-1er septembre 2025. Les critères de jugement détaillés figurent dans le
-guide d'exécution des manœuvres (annexes 5B et 5M, guide F3) du Code
-Sportif FAI, Section 4, Volume F3 Voltige.
-</details>
 
 ## Le programme en PDF
 

@@ -18,14 +18,9 @@ showSummary: false
 
 ## La compétition en bref
 
-L'**Aile d'or** est le contest historique du club : une compétition
-conviviale de voltige indoor qui réunit les pilotes autour d'un
-programme de vol noté, du niveau Promotion au niveau National, avec ses
-commentateurs et son jury.
-
-La fiche PDF ci-dessous est la **feuille de notation** utilisée le jour
-du contest (programme, juges, notes par figure — bordereau « Form B »
-voltige indoor).
+L'**Aile d'or** : L'Aile d'Or en F3P (avion de voltige indoor radiocommandé) 
+est le troisième niveau du parcours de progression fédéral de la FFAM, après 
+l'Aile de Bronze et l'Aile d'Argent.
 
 
 ## La fiche en PDF
