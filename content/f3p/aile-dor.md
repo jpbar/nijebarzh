@@ -3,6 +3,7 @@ title: "Aile d'or"
 weight: 40
 description: "La compétition Aile d'or : fiche descriptive du contest avion RC intérieur."
 summary: "La compétition Aile d'or : fiche descriptive du contest avion RC intérieur."
+featureimage: "modeles-du-club/Trivia.jpg"
 showSummary: false
 ---
 

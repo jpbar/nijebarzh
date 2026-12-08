@@ -3,6 +3,7 @@ title: "Programme Nationale B 2025-2027"
 weight: 30
 description: "Programme de vol F3P Nationale B 2025-2027 : manches, figures et critères de jugement."
 summary: "Programme de vol F3P Nationale B 2025-2027 : manches, figures et critères de jugement."
+featureimage: "modeles-du-club/rane_dos.jpg"
 showSummary: false
 ---
 
