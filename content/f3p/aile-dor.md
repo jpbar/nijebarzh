@@ -3,14 +3,14 @@ title: "Aile d'or"
 weight: 40
 description: "La compétition Aile d'or : fiche descriptive du contest avion RC intérieur."
 summary: "La compétition Aile d'or : fiche descriptive du contest avion RC intérieur."
-featureimage: "modeles-du-club/Trivia.jpg"
+featureimage: "modeles-du-club/FlyKeen1.JPG"
 showSummary: false
 ---
 
 # Aile d'or
 
 {{< gallery >}}
-{{< figure src="../../images/voltige-f3p/aile-or_aresti.jpg" caption="Aile d'or" >}}
+{{< figure src="../../images/voltige-f3p/aile-or_aresti.png" caption="Aile d'or" >}}
 {{< /gallery >}}
 
 ## Vidéo

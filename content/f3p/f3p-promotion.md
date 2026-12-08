@@ -3,7 +3,7 @@ title: "Programme Promotion 2025-2027"
 weight: 10
 description: "Programme de vol F3P Promotion 2025-2027 : manches, figures et critères de jugement."
 summary: "Programme de vol F3P Promotion 2025-2027 : manches, figures et critères de jugement."
-featureimage: "modeles-du-club/Trivia.jpg"
+featureimage: "modeles-du-club/trivia-depron.jpg"
 showSummary: false
 ---
 
