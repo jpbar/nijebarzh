@@ -30,7 +30,7 @@ showSummary: false
 | Sur le retour | Huit horizontal |
 | Enchainé | Vol tranche |
 | | Tonneau lent |
-| | Humpty Bump avec quart de tonneau en montée et en descente |
+| | Humpty Bump ++- avec quart de tonneau en montée et en descente |
 | | |
 | | |
 | | |
