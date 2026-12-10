@@ -22,7 +22,7 @@ depuis 2010.
 - **Vol indoor** : les séances de vol ont lieu salle des sports de Mespeler à Plouvien (Finistère)
 - **Vol de pente** : Menez Hom et dunes finistériennes
 - **Avion RC** : en partenariat avec le club de Brest Plouharzel
-- **Compétition F3P** : Promotion, National et International ([voir la rubrique F3P](/f3p/))
+- **Compétition F3P** : Promotion, Nationale A et Nationale B ([voir la rubrique Voltige F3P](/f3p/))
 
 ## Apprendre
 
