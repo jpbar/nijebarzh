@@ -7,8 +7,6 @@ featureimage: "modeles-du-club/FlyKeen1.JPG"
 showSummary: false
 ---
 
-# Aile d'or
-
 {{< gallery >}}
 {{< figure src="../../images/voltige-f3p/aile-or_aresti.png" caption="Aile d'or" >}}
 {{< /gallery >}}

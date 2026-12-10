@@ -7,8 +7,6 @@ featureimage: "modeles-du-club/trivia-depron.jpg"
 showSummary: false
 ---
 
-# Programme Promotion 2025-2027
-
 {{< gallery >}}
 {{< figure src="../../images/voltige-f3p/promotion_aresti.jpg" caption="Promotion" >}}
 {{< /gallery >}}

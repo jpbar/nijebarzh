@@ -7,8 +7,6 @@ featureimage: "modeles-du-club/rane_dos.jpg"
 showSummary: false
 ---
 
-# Programme Nationale B 2025-2027
-
 {{< gallery >}}
 {{< figure src="../../images/voltige-f3p/Nationale-B_aresti.jpg" caption="Nationale B" >}}
 {{< /gallery >}}

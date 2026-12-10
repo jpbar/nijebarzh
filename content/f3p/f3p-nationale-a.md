@@ -7,8 +7,6 @@ featureimage: "modeles-du-club/Trivia.jpg"
 showSummary: false
 ---
 
-# Programme Nationale A 2025-2027
-
 {{< gallery >}}
 {{< figure src="../../images/voltige-f3p/Nationale-A_aresti.jpg" caption="Nationale A" >}}
 {{< /gallery >}}
