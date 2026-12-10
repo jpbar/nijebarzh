@@ -5,8 +5,6 @@ categorie: "avion indoor"
 featureimage: "modeles-du-club/Trivia.jpg"
 ---
 
-# Trivia (mylar)
-
 | Caractéristique | Valeur |
 |---|---|
 | Poids | 72 g |

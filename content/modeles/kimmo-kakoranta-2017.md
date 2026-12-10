@@ -7,8 +7,6 @@ featureimage: "modeles-du-club/rane2-1.jpg"
 weight: 10
 ---
 
-# Rane2 en carbone
-
 Modèle du club construit d'après le plan Kimmo Kakoranta 2017.
 
 | Caractéristique | Valeur |

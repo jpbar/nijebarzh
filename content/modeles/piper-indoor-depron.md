@@ -5,8 +5,6 @@ categorie: "avion indoor"
 featureimage: "modeles-du-club/Piper170.jpg"
 ---
 
-# Piper indoor en dépron
-
 | Caractéristique | Valeur |
 |---|---|
 | Matériau | Dépron |

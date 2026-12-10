@@ -5,8 +5,6 @@ categorie: "avion indoor"
 featureimage: "modeles-du-club/SPIES.jpg"
 ---
 
-# Le SPIES
-
 Avion fabriqué à partir du plan RC Pilot N°95 — dépron 6 mm, jonc de carbone
 et entoilage en mylar.
 

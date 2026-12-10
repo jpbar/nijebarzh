@@ -5,8 +5,6 @@ categorie: "avion indoor"
 featureimage: "modeles-du-club/FlyKeen.JPG"
 ---
 
-# FlyKeen (construction perso)
-
 Avion en dépron 6 mm, jonc de carbone et entoilage en mylar.
 
 | Caractéristique | Valeur |
