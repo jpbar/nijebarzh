@@ -27,8 +27,7 @@ depuis 2010.
 ## Apprendre
 
 Nos membres accompagnent les débutants : pilotage, réglages, construction.
-Consultez nos [guides de construction](/avions-indoor/construction/)
-et la [documentation du club](/docs/).
+Consultez notre [guide de construction](/avions-indoor/).
 
 ## Agenda
 
