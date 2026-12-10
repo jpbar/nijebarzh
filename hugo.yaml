@@ -76,9 +76,6 @@ menus:
     - name: "Guide de construction"
       pageRef: "avions-indoor"
       weight: 30
-    - name: "Documentation"
-      pageRef: "docs"
-      weight: 40
     - name: "Galerie"
       pageRef: "galerie"
       weight: 50
