@@ -11,9 +11,9 @@ Voici quelques sites que nous vous conseillons de visiter :
 
 <div class="liens-logos">
 
-[![Club d'aéromodélisme de Brest-Plouarzel](../images/liens/aeroclub_du_finistere.gif)](https://www.brestaeromodelisme.com/)
+[![Club d'aéromodélisme de Brest-Plouarzel](../images/liens/aeroclub_du_finistere.gif)](http://www.brestaeromodelisme.com/)
 
-**[Club d'aéromodélisme de Brest-Plouarzel](https://www.brestaeromodelisme.com/)** — notre club partenaire pour la pratique de l'avion RC en extérieur.
+**[Club d'aéromodélisme de Brest-Plouarzel](http://www.brestaeromodelisme.com/)** — notre club partenaire pour la pratique de l'avion RC en extérieur.
 
 </div>
 
