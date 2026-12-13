@@ -1,6 +1,6 @@
-{{/* Masque le sélecteur de langue du header (site monolingue).
-Cible précise : le composant translations.html du thème Blowfish, dont le
-conteneur porte la classe "translation". Ne touche à rien d'autre. */}}
+{{/* Site monolingue sans recherche : masque le sélecteur de langue
+et la loupe de recherche du header (composants du thème Blowfish). */}}
 <style>
   header .translation { display: none !important; }
+  #search-button, #search-button-mobile { display: none !important; }
 </style>
