@@ -1,6 +1,6 @@
 ---
 title: "Nos journées indoor"
-weight: 50
+weight: 45
 ---
 
 En plus des séances habituelles, le club organise des journées de vol Indoor.

@@ -1,6 +1,6 @@
 ---
 title: "Liens"
-weight: 45
+weight: 50
 description: "Les sites amis du club Nij e Barzh : clubs partenaires et références de la voltige indoor F3P."
 showSummary: false
 ---
