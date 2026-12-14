@@ -50,10 +50,7 @@ params:
     orderByWeight: true
   homepage:
     layout: "landing"
-    showRecent: true
-    showRecentItems: 3
-    showMoreLink: true
-    showMoreLinkDest: "/posts/"
+    showRecent: false
   article:
     showReadingTime: false
     showDate: false
