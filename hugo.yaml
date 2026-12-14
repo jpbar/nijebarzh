@@ -79,6 +79,6 @@ menus:
     - name: "Liens"
       pageRef: "liens"
       weight: 45
-    - name: "Galerie"
-      pageRef: "galerie"
+    - name: "journees indoor"
+      pageRef: "journee-indoor"
       weight: 50
